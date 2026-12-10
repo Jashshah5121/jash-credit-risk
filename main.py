@@ -1,9 +1,12 @@
 import streamlit as st
 from prediction_helper import predict  # Ensure this is correctly linked to your prediction_helper.py
 
-# Set the page configuration and title
-st.set_page_config(page_title="Lauki Finance: Credit Risk Modelling", page_icon="📊")
-st.title("Lauki Finance: Credit Risk Modelling")
+# Presentation branding for the interview demo
+app_title = "Lauki Finance: Credit Risk Modelling"
+presenter = "Presented by Jash"
+st.set_page_config(page_title=f"{app_title} | {presenter}", page_icon="📊")
+st.title(app_title)
+st.write("Enter a sample borrower and loan profile to estimate default probability, credit score, and risk rating.")
 
 # Create rows of three columns each
 row1 = st.columns(3)
@@ -62,5 +65,5 @@ if st.button('Calculate Risk'):
     st.write(f"Credit Score: {credit_score}")
     st.write(f"Rating: {rating}")
 
-# Footer
+st.caption(presenter)
 # st.markdown('_Project From Codebasics ML Course_')
